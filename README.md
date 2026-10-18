@@ -41,24 +41,24 @@ Ensure you have the following installed on your local environment:
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/your-username/patient-care-record.git](https://github.com/your-username/patient-care-record.git)
+   git clone [https://github.com/dsmit116/patient-care-record.git](https://github.com/dsmit116/patient-care-record.git)
    cd patient-care-record  
 Create and activate a virtual environment:
-macOS/Linux:
-```bash
-    python3 -m venv venv
-    source venv/bin/activate
-Windows:
-  ```DOS
-    python -m venv venv
-    venv\Scripts\activate
+   macOS/Linux:
+   ```bash
+       python3 -m venv venv
+       source venv/bin/activate
+   Windows:
+     ```DOS
+       python -m venv venv
+       venv\Scripts\activate
 Install required dependencies:
-  pip install -r requirements.txt
+     pip install -r requirements.txt
 Initialize the local database:
-  python setup_db.py
+     python setup_db.py
 Run the application:
-  python app.py
+     python app.py
 Access the application:
-  [http://127.0.0.1:5000](http://127.0.0.1:5000)
+     [http://127.0.0.1:5000](http://127.0.0.1:5000)
 
 
